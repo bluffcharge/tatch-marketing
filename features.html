@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Features — Tatch</title>
+  <meta name="description" content="A toolkit for relationship-driven business development. The full BD cycle in one platform.">
+  <link rel="stylesheet" href="styles/site.css">
+  <link rel="icon" href="assets/logo/tatch-logomark.svg" type="image/svg+xml">
+  <style>
+    .features-hero { padding: 64px 0 24px; text-align: center; }
+    .features-hero h1 {
+      font-family: var(--font-sans); font-weight: 600;
+      font-size: clamp(48px, 7vw, 96px); line-height: 1; letter-spacing: -0.03em;
+      color: #000; margin: 0 auto; max-width: 16ch;
+    }
+    .stat-floats { position: relative; max-width: 980px; margin: 32px auto 56px; height: 0; }
+    .stat-floats span {
+      position: absolute; background: #fff; border: 1px solid var(--grey-200);
+      box-shadow: var(--shadow-md); padding: 10px 16px; border-radius: 12px;
+      font-family: var(--font-sans); font-weight: 600; font-size: 14px;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .stat-floats span small { color: var(--grey-500); font-size: 11px; font-weight: 500; display: block; }
+    .stat-floats span strong { font-size: 18px; }
+    .features-hero-cards {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+      max-width: 980px; margin: 56px auto 0;
+    }
+    .features-hero-cards .card-dark { display: grid; grid-template-columns: auto 1fr; gap: 16px; padding: 24px; min-height: 0; }
+    .features-hero-cards .card-dark .icon-pill {
+      width: 36px; height: 36px; border-radius: 999px; background: var(--royal-400);
+      display: grid; place-items: center;
+    }
+    .features-hero-cards .card-dark .icon-pill svg { width: 18px; height: 18px; }
+    .features-hero-cards h4 { color: #fff; margin: 0 0 6px; font-size: 15px; font-weight: 600; }
+    .features-hero-cards p { color: rgba(255,255,255,0.6); font-size: 13px; margin: 0; line-height: 1.45; }
+    @media (max-width: 720px) { .features-hero-cards { grid-template-columns: 1fr; } }
+
+    .cycle {
+      max-width: 1080px; margin: 32px auto 0;
+      padding: 32px 24px; background: #fff; border-radius: 18px; border: 1px solid var(--grey-200);
+    }
+    .cycle__row {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+      margin: 24px 0;
+    }
+    .cycle__step { text-align: center; }
+    .cycle__bubble {
+      display: grid; place-items: center;
+      width: 44px; height: 44px; border-radius: 999px;
+      background: var(--royal-400); color: #fff;
+      margin: 0 auto 8px; font-weight: 600;
+    }
+    .cycle__label {
+      font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+      color: var(--grey-500); margin-bottom: 12px;
+    }
+    .cycle__card {
+      background: #0B0B0D; color: #fff; border-radius: 12px; padding: 14px;
+      font-size: 12px; line-height: 1.45; min-height: 120px;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .cycle__card li { margin: 4px 0; list-style: none; padding-left: 12px; position: relative; color: rgba(255,255,255,0.7); }
+    .cycle__card li::before { content:''; position:absolute; left:0; top:7px; width:5px; height:5px; border-radius:999px; background: var(--royal-300); }
+    .cycle__card ul { padding: 0; margin: 0; }
+    .cycle__line {
+      height: 1px; background: var(--grey-300);
+      max-width: 800px; margin: 0 auto;
+      position: relative; top: -130px;
+      z-index: 0;
+    }
+    .cycle__caption {
+      max-width: 640px; margin: 32px auto 0; text-align: center;
+      font-size: 14px; color: var(--grey-700);
+    }
+    @media (max-width: 880px) {
+      .cycle__row { grid-template-columns: 1fr 1fr; }
+      .cycle__line { display: none; }
+    }
+
+    .feature-list {
+      max-width: 1080px; margin: 48px auto 0;
+      display: grid; gap: 16px;
+    }
+    .feature-list article {
+      background: #fff; border: 1px solid var(--grey-200); border-radius: 18px;
+      padding: 32px; display: grid; grid-template-columns: 280px 1fr auto; gap: 32px; align-items: center;
+    }
+    .feature-list article h3 { font-size: 22px; margin: 0 0 8px; }
+    .feature-list article p { color: var(--grey-700); font-size: 14px; line-height: 1.55; margin: 0; }
+    .feature-list article .more { color: var(--grey-500); font-size: 13px; font-weight: 500; }
+    @media (max-width: 880px) { .feature-list article { grid-template-columns: 1fr; gap: 12px; } }
+
+    .compare {
+      max-width: 980px; margin: 48px auto 0;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+    }
+    .compare__col {
+      background: #fff; border-radius: 18px; padding: 24px;
+      border: 1px solid var(--grey-200);
+    }
+    .compare__col--brand { background: linear-gradient(135deg, #4A1EAA, #5E28D6 50%, #7533FF); color: #fff; border: none; }
+    .compare__col--brand h4 { color: #fff; }
+    .compare__col h4 { font-size: 14px; font-weight: 600; margin: 0 0 16px; }
+    .compare__cols-2 {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 24px; font-size: 13px;
+    }
+    .compare__cols-2 div p { margin: 0 0 12px; line-height: 1.45; color: var(--grey-700); }
+    .compare__col--brand p { color: rgba(255,255,255,0.85); }
+    .compare__col--brand ul { list-style: none; padding: 0; margin: 0; font-size: 13px; }
+    .compare__col--brand li { padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.15); }
+    .compare__col--brand li:last-child { border-bottom: 0; }
+    @media (max-width: 720px) { .compare { grid-template-columns: 1fr; } .compare__cols-2 { grid-template-columns: 1fr; } }
+
+    .faq {
+      max-width: 760px; margin: 48px auto 0;
+      background: #0B0B0D; border-radius: 18px; padding: 16px;
+    }
+    .faq details { border-bottom: 1px solid rgba(255,255,255,0.08); padding: 16px 8px; }
+    .faq details:last-of-type { border-bottom: 0; }
+    .faq summary {
+      cursor: pointer; color: #fff; font-weight: 500; font-size: 15px;
+      list-style: none; display: flex; justify-content: space-between; align-items: center;
+    }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after {
+      content: '+'; color: rgba(255,255,255,0.5); font-size: 20px; line-height: 1;
+    }
+    .faq details[open] summary::after { content: '–'; }
+    .faq p { color: rgba(255,255,255,0.65); font-size: 14px; margin: 12px 4px 0; line-height: 1.55; }
+  </style>
+</head>
+<body>
+<header class="topnav">
+  <div class="container topnav__inner">
+    <a href="/" class="topnav__brand"><svg viewBox="0 0 56 56" fill="none"><defs><linearGradient id="navMark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#00BBFF"/><stop offset="50%" stop-color="#7533FF"/><stop offset="100%" stop-color="#FF40F5"/></linearGradient></defs><g transform="translate(13.85, 1.2)"><path fill="url(#navMark)" d="M 5.45 25.4 L 0 25.4 L 0 14.6 L 5.45 14.6 L 5.45 7.55 L 20.2 0 L 20.2 14.6 L 28.3 14.6 L 28.3 25.4 L 4.4 25.4 M 6.5 28.2 L 28.3 28.2 L 28.3 39 L 22.85 39 L 22.85 46.05 L 8.1 53.6 L 8.1 39 L 0 39 L 0 28.2 L 8.1 28.2"/></g></svg><span>tatch</span></a>
+    <nav class="topnav__links" aria-label="Primary">
+      <a href="/features.html" class="topnav__link" data-nav-link>Features</a>
+      <a href="/about.html" class="topnav__link" data-nav-link>About</a>
+      <a href="/request-demo.html" class="topnav__link topnav__link--cta" data-nav-link>Book demo</a>
+    </nav>
+    <button class="topnav__menu-btn" data-menu-open aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="17" x2="21" y2="17"/></svg></button>
+  </div>
+</header>
+<div class="mobile-drawer" data-drawer aria-hidden="true">
+  <div class="mobile-drawer__head">
+    <a href="/" class="mobile-drawer__brand"><svg viewBox="0 0 56 56" fill="none"><defs><linearGradient id="drawerMark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#00BBFF"/><stop offset="50%" stop-color="#7533FF"/><stop offset="100%" stop-color="#FF40F5"/></linearGradient></defs><g transform="translate(13.85, 1.2)"><path fill="url(#drawerMark)" d="M 5.45 25.4 L 0 25.4 L 0 14.6 L 5.45 14.6 L 5.45 7.55 L 20.2 0 L 20.2 14.6 L 28.3 14.6 L 28.3 25.4 L 4.4 25.4 M 6.5 28.2 L 28.3 28.2 L 28.3 39 L 22.85 39 L 22.85 46.05 L 8.1 53.6 L 8.1 39 L 0 39 L 0 28.2 L 8.1 28.2"/></g></svg><span>tatch</span></a>
+    <button class="mobile-drawer__close" data-menu-close>Close</button>
+  </div>
+  <div class="mobile-drawer__links">
+    <a href="/features.html" class="mobile-drawer__link">Features</a>
+    <a href="/about.html" class="mobile-drawer__link">About</a>
+    <a href="/request-demo.html" class="mobile-drawer__link">Book demo</a>
+  </div>
+</div>
+
+<main>
+  <section class="features-hero">
+    <div class="container">
+      <div class="stat-floats">
+        <span style="left:6%; top:8px;"><div><small>Active leads</small><strong>38</strong></div></span>
+        <span style="right:8%; top:8px;"><div><small>Tasks today</small><strong>52</strong></div></span>
+        <span style="left:14%; top:124px;"><div><small>Pipeline</small><strong>$23,560</strong></div></span>
+        <span style="right:6%; top:148px;"><div><small>Visits this week</small><strong>76</strong></div></span>
+      </div>
+      <h1>A toolkit for<br>relationship-driven<br>business development</h1>
+      <p class="lede" style="max-width: 580px; margin: 24px auto 0;">Tatch handles the day-to-day so business development teams can do what software treats inside the genuine connections, meeting follow-ups, and referrals, so you can focus on turning relationships into opportunities.</p>
+
+      <div class="features-hero-cards">
+        <article class="card-dark">
+          <span class="icon-pill"><svg viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="12" r="3"/></svg></span>
+          <div>
+            <h4>Build deeper connections</h4>
+            <p>that actually convert. Focus on relationship quality over quantity.</p>
+          </div>
+        </article>
+        <article class="card-dark">
+          <span class="icon-pill"><svg viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="12" r="3"/></svg></span>
+          <div>
+            <h4>Stay fully present</h4>
+            <p>when relationships matter most. Remove admin bottlenecks so you can focus on moving deals forward.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="h2">The full business<br>development cycle,<br>in one platform</h2>
+      </div>
+      <div class="cycle">
+        <div class="cycle__row">
+          <div class="cycle__step">
+            <div class="cycle__label">Plan &amp; navigate</div>
+            <div class="cycle__bubble">1</div>
+            <div class="cycle__card"><ul><li>AI-tagged target leads</li><li>Map-based territory plans</li><li>Daily route optimisation</li></ul></div>
+          </div>
+          <div class="cycle__step">
+            <div class="cycle__label">Check-in &amp; capture</div>
+            <div class="cycle__bubble">2</div>
+            <div class="cycle__card"><ul><li>Log activities</li><li>Voice &amp; photo notes</li><li>Auto-summarised follow-ups</li></ul></div>
+          </div>
+          <div class="cycle__step">
+            <div class="cycle__label">Engage &amp; nurture</div>
+            <div class="cycle__bubble">3</div>
+            <div class="cycle__card"><ul><li>Account scoring</li><li>Cadence management</li><li>Templated outreach</li></ul></div>
+          </div>
+          <div class="cycle__step">
+            <div class="cycle__label">Refer, reward &amp; report</div>
+            <div class="cycle__bubble">4</div>
+            <div class="cycle__card"><ul><li>Referral tracking</li><li>Reward distribution</li><li>Pipeline reporting</li></ul></div>
+          </div>
+        </div>
+        <div class="cycle__line"></div>
+        <p class="cycle__caption">From the first route of the day to the moment a partner turns into a referral, Tatch keeps your team's entire workflow connected — so nothing falls through the cracks and every relationship has a clear path forward.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="h2">Features that match<br>their workflow</h2>
+      </div>
+      <div class="feature-list">
+        <article>
+          <div></div>
+          <div>
+            <h3>Territory Management</h3>
+            <p>Define and assign territories so every rep knows exactly where to focus. Build coverage plans that align with how your team's grouped, eliminate overlap, and make sure no high-value lead goes uncontacted.</p>
+          </div>
+          <a href="#" class="more">View →</a>
+        </article>
+        <article>
+          <div></div>
+          <div>
+            <h3>TatchLine</h3>
+            <p>One phone, one number — TatchLine gives reps a dedicated business line on their personal device. Every call, text and voice memo gets attached to the right account, so context never leaves the relationship.</p>
+          </div>
+          <a href="#" class="more">View →</a>
+        </article>
+        <article>
+          <div></div>
+          <div>
+            <h3>AI Lead Finder</h3>
+            <p>Stop chasing referrals. Tatch's AI scans across high-value companies and contacts and matches relationship-fit so your team appears more nearby in the leads most likely to convert. Not the ones that emailed in first.</p>
+          </div>
+          <a href="#" class="more">View →</a>
+        </article>
+        <article>
+          <div></div>
+          <div>
+            <h3>Routing &amp; check-ins</h3>
+            <p>A multi-stop visit, daily checks, plus pop-ups, and stretches stays. Turn an in-route navigation pad open so every stop, and what happens before they hit the road, is on time.</p>
+          </div>
+          <a href="#" class="more">View →</a>
+        </article>
+        <article>
+          <div></div>
+          <div>
+            <h3>Dash</h3>
+            <p>A real-time dashboard that gives managers full visibility on team activity, progress, and results. Manage your team based in insights, not guesswork — and coach from anywhere with built-in check-in cadences.</p>
+          </div>
+          <a href="#" class="more">View →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="h2">Tatch isn't a traditional CRM<br>or a sales automation platform</h2>
+        <p class="lede" style="margin-top: 16px;">It's something very different — a software solution for people who love relationship building, not transactions and what makes all the difference.</p>
+      </div>
+      <div class="compare">
+        <div class="compare__col">
+          <div class="compare__cols-2">
+            <div>
+              <h4>Traditional CRM</h4>
+              <p>Built for tracking pipeline.</p>
+              <p>Optimises for volume.</p>
+              <p>Salespeople-minded.</p>
+            </div>
+            <div>
+              <h4>Sales Automation</h4>
+              <p>Built for outreach velocity.</p>
+              <p>Optimises for outbound.</p>
+              <p>Lead-generation-minded.</p>
+            </div>
+          </div>
+        </div>
+        <div class="compare__col compare__col--brand">
+          <h4 style="display:flex; align-items:center; gap:8px;">
+            <span style="width:18px;height:18px;border-radius:999px;background:#fff;display:inline-grid;place-items:center;"><svg viewBox="0 0 56 56" style="width:11px;height:11px;"><g transform="translate(13.85, 1.2)"><path fill="#7533FF" d="M 5.45 25.4 L 0 25.4 L 0 14.6 L 5.45 14.6 L 5.45 7.55 L 20.2 0 L 20.2 14.6 L 28.3 14.6 L 28.3 25.4 L 4.4 25.4 M 6.5 28.2 L 28.3 28.2 L 28.3 39 L 22.85 39 L 22.85 46.05 L 8.1 53.6 L 8.1 39 L 0 39 L 0 28.2 L 8.1 28.2"/></g></svg></span>
+            tatch
+          </h4>
+          <ul>
+            <li>Built for relationship-building, not selling</li>
+            <li>Optimises for consistency and trust</li>
+            <li>Business-development-minded</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="section-heading">
+        <h2 class="h2">FAQs</h2>
+      </div>
+      <div class="faq">
+        <details><summary>How does the AI customer optimisation work?</summary><p>It enriches every account with relationship-fit signals — past interactions, mutual contacts, territory context — and ranks them so reps focus on the leads most likely to convert.</p></details>
+        <details open><summary>How does the visit phone number system work?</summary><p>TatchLine gives every rep a dedicated business number that lives inside Tatch. Calls, texts, and voicemails attach to the right account automatically, so context never leaves the relationship.</p></details>
+        <details><summary>How does Tatch help with team training and onboarding?</summary><p>Every account history, route, and outcome is logged inside Tatch — so new reps ramp on real plays, not slide decks. Managers can clone winning playbooks across the team.</p></details>
+        <details><summary>Can I coach my team remotely through Tatch?</summary><p>Yes. The Dash gives managers live visibility into routes, check-ins, and pipeline movement — and Tatch surfaces coaching moments before they become problems.</p></details>
+        <details><summary>How does the referral partner system work?</summary><p>Tatch tracks every introduction, automates rewards, and shows you which partnerships compound into revenue, so referrals become a real, measurable channel.</p></details>
+        <details><summary>Why focus on "depth over breadth" in business?</summary><p>Because relationships compound. Ten accounts that trust you outperform a hundred that don't, every quarter — and Tatch is built around that math.</p></details>
+      </div>
+      <p style="text-align:center; margin-top: 32px;"><a href="/request-demo.html" class="btn btn--ghost">View pricing</a></p>
+    </div>
+  </section>
+
+  <section class="final-cta">
+    <div class="container">
+      <h2 class="final-cta__heading">Are you <span class="logomark-inline" aria-hidden="true"><svg viewBox="0 0 56 56" fill="none"><g transform="translate(13.85, 1.2)"><path fill="#fff" d="M 5.45 25.4 L 0 25.4 L 0 14.6 L 5.45 14.6 L 5.45 7.55 L 20.2 0 L 20.2 14.6 L 28.3 14.6 L 28.3 25.4 L 4.4 25.4 M 6.5 28.2 L 28.3 28.2 L 28.3 39 L 22.85 39 L 22.85 46.05 L 8.1 53.6 L 8.1 39 L 0 39 L 0 28.2 L 8.1 28.2"/></g></svg></span> ready to<br>own your pipeline?</h2>
+      <a href="/request-demo.html" class="btn btn--primary">Book demo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="/features.html">Features</a>
+      <a href="/about.html">About</a>
+      <a href="/request-demo.html">Book demo</a>
+    </nav>
+    <hr class="divider">
+    <div class="footer__bottom">
+      <a href="/" class="footer__brand"><svg viewBox="0 0 56 56" fill="none"><defs><linearGradient id="footMark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#00BBFF"/><stop offset="50%" stop-color="#7533FF"/><stop offset="100%" stop-color="#FF40F5"/></linearGradient></defs><g transform="translate(13.85, 1.2)"><path fill="url(#footMark)" d="M 5.45 25.4 L 0 25.4 L 0 14.6 L 5.45 14.6 L 5.45 7.55 L 20.2 0 L 20.2 14.6 L 28.3 14.6 L 28.3 25.4 L 4.4 25.4 M 6.5 28.2 L 28.3 28.2 L 28.3 39 L 22.85 39 L 22.85 46.05 L 8.1 53.6 L 8.1 39 L 0 39 L 0 28.2 L 8.1 28.2"/></g></svg><span>tatch</span></a>
+      <div class="footer__legal">
+        <a href="https://app.tatch.ai">Login</a>
+        <a href="/legal/privacy.html">Privacy Policy</a>
+        <a href="/legal/terms.html">Terms of Service</a>
+        <span>© 2026 Tatch Ventures Inc.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="scripts/site.js" defer></script>
+</body>
+</html>

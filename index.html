@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tatch — Business development software for relationship-builders</title>
+  <meta name="description" content="Tatch handles the day-to-day so your business development team can focus on showing up, earning trust, and turning relationships into opportunities.">
+  <link rel="preload" href="fonts/Geist-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles/site.css">
+  <link rel="icon" href="assets/logo/tatch-logomark.svg" type="image/svg+xml">
+</head>
+<body>
+
+<!-- Loading splash (one-shot per session) -->
+<div class="splash" data-splash>
+  <h1 class="splash__mark">tatch</h1>
+  <div class="splash__progress">
+    <span data-splash-pct>0%</span>
+    <span class="splash__bar-track"><span class="splash__bar-fill" data-splash-bar></span></span>
+  </div>
+</div>
+
+<!-- Top nav -->
+<header class="topnav">
+  <div class="container topnav__inner">
+    <a href="/" class="topnav__brand" aria-label="Tatch home">
+      <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="navMark" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#00BBFF"/><stop offset="50%" stop-color="#7533FF"/><stop offset="100%" stop-color="#FF40F5"/>
+          </linearGradient>
+        </defs>
+        <g transform="translate(13.85, 1.2)"><path fill="url(#navMark)" d="M 5.45 25.4 L 0 25.4 L 0 14.6 L 5.45 14.6 L 5.45 7.55 L 20.2 0 L 20.2 14.6 L 28.3 14.6 L 28.3 25.4 L 4.4 25.4 M 6.5 28.2 L 28.3 28.2 L 28.3 39 L 22.85 39 L 22.85 46.05 L 8.1 53.6 L 8.1 39 L 0 39 L 0 28.2 L 8.1 28.2"/></g>
+      </svg>
+      <span>tatch</span>
+    </a>
+    <nav class="topnav__links" aria-label="Primary">
+      <a href="/features.html" class="topnav__link" data-nav-link>Features</a>
+      <a href="/about.html" class="topnav__link" data-nav-link>About</a>
+      <a href="/request-demo.html" class="topnav__link topnav__link--cta" data-nav-link>Book demo</a>
+    </nav>
+    <button class="topnav__menu-btn" data-menu-open aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile drawer -->
+<div class="mobile-drawer" data-drawer aria-hidden="true">
+  <div class="mobile-drawer__head">
+    <a href="/" class="mobile-drawer__brand">
+      <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="drawerMark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#00BBFF"/><stop offset="50%" stop-color="#7533FF"/><stop offset="100%" stop-color="#FF40F5"/></linearGradient></defs>
+        <g transform="translate(13.85, 1.2)"><path fill="url(#drawerMark)" d="M 5.45 25.4 L 0 25.4 L 0 14.6 L 5.45 14.6 L 5.45 7.55 L 20.2 0 L 20.2 14.6 L 28.3 14.6 L 28.3 25.4 L 4.4 25.4 M 6.5 28.2 L 28.3 28.2 L 28.3 39 L 22.85 39 L 22.85 46.05 L 8.1 53.6 L 8.1 39 L 0 39 L 0 28.2 L 8.1 28.2"/></g>
+      </svg>
+      <span>tatch</span>
+    </a>
+    <button class="mobile-drawer__close" data-menu-close>Close</button>
+  </div>
+  <div class="mobile-drawer__links">
+    <a href="/features.html" class="mobile-drawer__link">Features</a>
+    <a href="/about.html" class="mobile-drawer__link">About</a>
+    <a href="/request-demo.html" class="mobile-drawer__link">Book demo</a>
+  </div>
+</div>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1 class="wordmark hero__wordmark">tatch</h1>
+      <div class="hero__row">
+        <div class="hero__copy">
+          <p class="lead-mix">
+            <strong>Business development software for people who build relationships face-to-face.</strong>
+            <span>We handle the day-to-day work so your business development team can focus on showing up, earning trust, and turning relationships into opportunities.</span>
+          </p>
+          <p style="margin-top: 28px;"><a href="/request-demo.html" class="btn btn--ghost">Book demo</a></p>
+        </div>
+        <div class="hero__video" aria-hidden="true">
+          <div class="motion-bg"></div>
+          <div class="hero__play">
+            <span class="hero__play-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7-11-7z"/></svg>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__big-video" aria-hidden="true">
+        <div class="motion-bg"></div>
+        <div class="hero__play">
+          <span class="hero__play-btn" style="width:72px;height:72px;">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="width:28px;height:28px;"><path d="M8 5v14l11-7-11-7z"/></svg>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who Tatch is for -->
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Who Tatch is for</p>
+        <h2 class="h2">
+          <strong>Tatch is designed for business development teams</strong>
+          <span>who believe genuine connections still matter and sales professionals ready to turn relationships into referrals.</span>
+        </h2>
+        <div class="chip-row">
+          <span class="chip">Medical Supply</span>
+          <span class="chip">Home Health Services</span>
+          <span class="chip">Pharmaceutical Sales</span>
+          <span class="chip">Building Services</span>
+          <span class="chip">Property Restoration</span>
+          <span class="chip">Janitorial Services</span>
+          <span class="chip">Food &amp; Beverage Distribution</span>
+          <span class="chip">Dairy</span>
+          <span class="chip">Paper Products &amp; Cleaning Supplies</span>
+          <span class="chip">Tool &amp; Equipment Suppliers</span>
+          <span class="chip">Retail Supply</span>
+          <span class="chip">Merchandising</span>
+          <span class="chip">Industrial &amp; Janitorial Supplies</span>
+          <span class="chip">Equipment &amp; Foodservice</span>
+          <span class="chip">Office &amp; Facility Supply</span>
+          <span class="chip">Education &amp; Institutional Services</span>
+          <span class="chip">Wholesale Produce &amp; Dairy</span>
+          <span class="chip">Healthcare Supply</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">How it works</p>
+        <h2 class="h2">
+          <strong>Tatch frees you from the hassle of day-to-day admin</strong>
+          <span>with tools that cover every stage of the business development cycle.</span>
+        </h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline__step">
+          <div class="timeline__media">Territory map</div>
+          <div>
+            <h3 class="h3">Manage territories</h3>
+            <p>Build targeted territories that match your team's focus, route efficiency, and stay on track in each lead given. Plan lead routes, check-ins, and get a complete picture of what's near.</p>
+            <ul>
+              <li>Discover high-value leads</li>
+              <li>Plan routes &amp; check-ins</li>
+              <li>Log activities &amp; complete tasks</li>
+              <li>Refer, reward &amp; repeat</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline__step">
+          <div class="timeline__media">TatchLine activity feed</div>
+          <div>
+            <h3 class="h3">Capture every interaction</h3>
+            <p>One thumb-friendly feed for calls, drop-ins, and notes. Stop losing context between appointments — TatchLine keeps every touchpoint searchable and tied to the relationship that earned it.</p>
+            <ul>
+              <li>Voice-to-text field notes</li>
+              <li>Photo &amp; document attachments</li>
+              <li>Searchable history per account</li>
+              <li>Auto-summarised follow-ups</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline__step">
+          <div class="timeline__media">AI lead finder</div>
+          <div>
+            <h3 class="h3">Find leads worth showing up for</h3>
+            <p>Tatch's AI surfaces high-fit accounts before competitors do, scoring them on the relationship signals that actually predict revenue.</p>
+            <ul>
+              <li>Industry &amp; territory targeting</li>
+              <li>Relationship-fit scoring</li>
+              <li>Auto-enriched contact details</li>
+              <li>Refer, reward &amp; repeat</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline__step">
+          <div class="timeline__media">Refer &amp; reward</div>
+          <div>
+            <h3 class="h3">Refer, reward &amp; repeat</h3>
+            <p>Turn happy customers into a referral engine you actually own. Tatch tracks every introduction, automates rewards, and shows you which relationships compound into revenue.</p>
+            <ul>
+              <li>Referral program management</li>
+              <li>Reward distribution tracking</li>
+              <li>Compounding pipeline reports</li>
+              <li>Built-in nudge automations</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Own your leads -->
+  <section class="section">
+    <div class="container">
+      <div class="cloud" aria-hidden="true">
+        <span class="cloud__chip" style="top:6%;left:18%;">Territory Management</span>
+        <span class="cloud__chip" style="top:10%;left:62%;">Relationship tracking</span>
+        <span class="cloud__chip" style="top:30%;left:8%;">Reward distribution</span>
+        <span class="cloud__chip" style="top:34%;left:70%;">Routing &amp; check-ins</span>
+        <span class="cloud__chip" style="top:58%;left:14%;">AI lead finder</span>
+        <span class="cloud__chip" style="top:62%;left:60%;">Business lead management</span>
+        <h3 class="cloud__wordmark">tatch</h3>
+      </div>
+      <p style="text-align:center; margin-top: 16px;"><a href="/features.html" class="btn btn--ghost">Learn more</a></p>
+
+      <div class="section-heading" style="margin-top: 80px;">
+        <h2 class="h2">Own your leads,<br>change your business</h2>
+        <p class="lede" style="margin-top: 20px;">Take back the lead generation process and simplify your pipeline from start to finish. Owning the relationship is all it takes to change your business — make sure you do it.</p>
+      </div>
+
+      <div class="cards-3">
+        <article class="card-dark">
+          <span class="dot" aria-hidden="true"></span>
+          <h4>Quality relationships beat lead volume every time</h4>
+          <p>Stop optimising for noise. Tatch lets your team focus on the ten conversations that compound, not the hundred that go nowhere.</p>
+        </article>
+        <article class="card-dark">
+          <span class="dot" aria-hidden="true"></span>
+          <h4>Stop automating relationships, start enabling presence</h4>
+          <p>Automation belongs on admin, not on people. We handle the busywork so showing up in person stays the highest-leverage thing your team does.</p>
+        </article>
+        <article class="card-dark">
+          <span class="dot" aria-hidden="true"></span>
+          <h4>Take complete ownership of your lead pipeline</h4>
+          <p>No vendor leads, no shared funnels, no rented audiences. The pipeline you build inside Tatch is yours to keep.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founder story -->
+  <section class="section">
+    <div class="container">
+      <div class="founder-split">
+        <article class="founder-card">
+          <h3>Built by someone who did it first</h3>
+          <p>Eduard Mirzoian refused to build a business on borrowed vendor leads and brittle, off-the-shelf systems. So he built Tatch — a software solution that puts genuine care above transactional sales tactics.</p>
+          <div class="founder-stats">
+            <div><strong>15</strong><span>years of growth experience</span></div>
+            <div><strong>$25M</strong><span>company business revenue</span></div>
+            <div><strong>85–90%</strong><span>of revenue from referrals</span></div>
+          </div>
+          <p><a href="/about.html" class="btn btn--ghost" style="background: rgba(255,255,255,0.08); color: #fff;">Learn more</a></p>
+        </article>
+        <aside class="quote-card" aria-label="Founder quote">
+          <div class="motion-bg"></div>
+          <div class="quote-card__inner">
+            <div class="quote-card__bubble">
+              <p style="margin:0;">"Building a business on your own is hard. Finding leads and managing your own systems is a balancing act that usually happens at the expense of relationship-building. That's why I built Tatch, so you don't have to piece things together like I did."</p>
+              <div class="who">
+                <span class="avatar" aria-hidden="true"></span>
+                <span><strong style="color:#000;font-weight:600;">Eduard Mirzoian</strong> — Tatch Founder &amp; CEO</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final-cta">
+    <div class="container">
+      <h2 class="final-cta__heading">
+        Are you
+        <span class="logomark-inline" aria-hidden="true">
+          <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(13.85, 1.2)"><path fill="#fff" d="M 5.45 25.4 L 0 25.4 L 0 14.6 L 5.45 14.6 L 5.45 7.55 L 20.2 0 L 20.2 14.6 L 28.3 14.6 L 28.3 25.4 L 4.4 25.4 M 6.5 28.2 L 28.3 28.2 L 28.3 39 L 22.85 39 L 22.85 46.05 L 8.1 53.6 L 8.1 39 L 0 39 L 0 28.2 L 8.1 28.2"/></g>
+          </svg>
+        </span>
+        ready to<br>own your pipeline?
+      </h2>
+      <a href="/request-demo.html" class="btn btn--primary">Book demo</a>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="/features.html">Features</a>
+      <a href="/about.html">About</a>
+      <a href="/request-demo.html">Book demo</a>
+    </nav>
+    <hr class="divider">
+    <div class="footer__bottom">
+      <a href="/" class="footer__brand" aria-label="Tatch home">
+        <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="footMark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#00BBFF"/><stop offset="50%" stop-color="#7533FF"/><stop offset="100%" stop-color="#FF40F5"/></linearGradient></defs>
+          <g transform="translate(13.85, 1.2)"><path fill="url(#footMark)" d="M 5.45 25.4 L 0 25.4 L 0 14.6 L 5.45 14.6 L 5.45 7.55 L 20.2 0 L 20.2 14.6 L 28.3 14.6 L 28.3 25.4 L 4.4 25.4 M 6.5 28.2 L 28.3 28.2 L 28.3 39 L 22.85 39 L 22.85 46.05 L 8.1 53.6 L 8.1 39 L 0 39 L 0 28.2 L 8.1 28.2"/></g>
+        </svg>
+        <span>tatch</span>
+      </a>
+      <div class="footer__legal">
+        <a href="https://app.tatch.ai">Login</a>
+        <a href="/legal/privacy.html">Privacy Policy</a>
+        <a href="/legal/terms.html">Terms of Service</a>
+        <span>© 2026 Tatch Ventures Inc.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="scripts/site.js" defer></script>
+</body>
+</html>

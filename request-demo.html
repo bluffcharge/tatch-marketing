@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a demo — Tatch</title>
+  <meta name="description" content="Tired of being tethered to your desk? Go from admin to relationship-building faster with Tatch.">
+  <link rel="stylesheet" href="styles/site.css">
+  <link rel="icon" href="assets/logo/tatch-logomark.svg" type="image/svg+xml">
+  <style>
+    .demo-hero {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 64px;
+      max-width: 1180px; margin: 56px auto 0; padding: 0 32px; align-items: start;
+    }
+    .demo-hero h1 {
+      font-family: var(--font-sans); font-weight: 600;
+      font-size: clamp(48px, 6vw, 80px); line-height: 1; letter-spacing: -0.03em;
+      color: #000; margin: 0;
+    }
+    .demo-hero h1 .logomark-inline { width: 0.85em; height: 0.85em; }
+    .demo-hero p { color: var(--grey-700); font-size: 15px; line-height: 1.55; margin: 24px 0 0; max-width: 32ch; }
+
+    .demo-form {
+      background: #fff; border-radius: 22px; padding: 32px;
+      border: 1px solid var(--grey-200);
+      box-shadow: 0 2px 24px rgba(80, 60, 200, 0.06);
+    }
+    .demo-form h3 { font-size: 14px; font-weight: 600; margin: 0 0 24px; color: #000; }
+    .demo-form .field { display: grid; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--grey-200); }
+    .demo-form .field:last-of-type { border-bottom: 0; }
+    .demo-form label { font-size: 13px; color: var(--grey-600); }
+    .demo-form input, .demo-form select, .demo-form textarea {
+      border: 0; outline: 0; padding: 0; background: transparent;
+      font-size: 15px; color: #000;
+    }
+    .demo-form textarea { resize: vertical; min-height: 60px; }
+    .demo-form select { appearance: none; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%237B7F8C' stroke-width='2'><polyline points='6 9 12 15 18 9'/></svg>"); background-repeat: no-repeat; background-position: right 4px center; padding-right: 24px; }
+    .demo-form .submit { margin-top: 24px; }
+
+    @media (max-width: 880px) {
+      .demo-hero { grid-template-columns: 1fr; gap: 32px; padding: 0 20px; }
+    }
+  </style>
+</head>
+<body>
+<header class="topnav">
+  <div class="container topnav__inner">
+    <a href="/" class="topnav__brand"><svg viewBox="0 0 56 56" fill="none"><defs><linearGradient id="navMark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#00BBFF"/><stop offset="50%" stop-color="#7533FF"/><stop offset="100%" stop-color="#FF40F5"/></linearGradient></defs><g transform="translate(13.85, 1.2)"><path fill="url(#navMark)" d="M 5.45 25.4 L 0 25.4 L 0 14.6 L 5.45 14.6 L 5.45 7.55 L 20.2 0 L 20.2 14.6 L 28.3 14.6 L 28.3 25.4 L 4.4 25.4 M 6.5 28.2 L 28.3 28.2 L 28.3 39 L 22.85 39 L 22.85 46.05 L 8.1 53.6 L 8.1 39 L 0 39 L 0 28.2 L 8.1 28.2"/></g></svg><span>tatch</span></a>
+    <nav class="topnav__links" aria-label="Primary">
+      <a href="/features.html" class="topnav__link" data-nav-link>Features</a>
+      <a href="/about.html" class="topnav__link" data-nav-link>About</a>
+      <a href="/request-demo.html" class="topnav__link topnav__link--cta" data-nav-link>Book demo</a>
+    </nav>
+    <button class="topnav__menu-btn" data-menu-open aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="17" x2="21" y2="17"/></svg></button>
+  </div>
+</header>
+<div class="mobile-drawer" data-drawer aria-hidden="true">
+  <div class="mobile-drawer__head">
+    <a href="/" class="mobile-drawer__brand"><svg viewBox="0 0 56 56" fill="none"><defs><linearGradient id="drawerMark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#00BBFF"/><stop offset="50%" stop-color="#7533FF"/><stop offset="100%" stop-color="#FF40F5"/></linearGradient></defs><g transform="translate(13.85, 1.2)"><path fill="url(#drawerMark)" d="M 5.45 25.4 L 0 25.4 L 0 14.6 L 5.45 14.6 L 5.45 7.55 L 20.2 0 L 20.2 14.6 L 28.3 14.6 L 28.3 25.4 L 4.4 25.4 M 6.5 28.2 L 28.3 28.2 L 28.3 39 L 22.85 39 L 22.85 46.05 L 8.1 53.6 L 8.1 39 L 0 39 L 0 28.2 L 8.1 28.2"/></g></svg><span>tatch</span></a>
+    <button class="mobile-drawer__close" data-menu-close>Close</button>
+  </div>
+  <div class="mobile-drawer__links">
+    <a href="/features.html" class="mobile-drawer__link">Features</a>
+    <a href="/about.html" class="mobile-drawer__link">About</a>
+    <a href="/request-demo.html" class="mobile-drawer__link">Book demo</a>
+  </div>
+</div>
+
+<main>
+  <section class="demo-hero">
+    <div>
+      <h1>
+        Get started<br>
+        with
+        <span class="logomark-inline" aria-hidden="true">
+          <svg viewBox="0 0 56 56" fill="none"><g transform="translate(13.85, 1.2)"><path fill="#fff" d="M 5.45 25.4 L 0 25.4 L 0 14.6 L 5.45 14.6 L 5.45 7.55 L 20.2 0 L 20.2 14.6 L 28.3 14.6 L 28.3 25.4 L 4.4 25.4 M 6.5 28.2 L 28.3 28.2 L 28.3 39 L 22.85 39 L 22.85 46.05 L 8.1 53.6 L 8.1 39 L 0 39 L 0 28.2 L 8.1 28.2"/></g></svg>
+        </span>
+        Tatch
+      </h1>
+      <p>Tired of being tethered to your desk? Go from admin to relationship-building faster and easier with Tatch.</p>
+    </div>
+
+    <form class="demo-form" onsubmit="event.preventDefault(); this.querySelector('.submit').textContent='Thanks — we\\'ll be in touch';">
+      <h3>Tell us about yourself</h3>
+      <div class="field"><label for="fn">First Name*</label><input id="fn" name="firstName" required></div>
+      <div class="field"><label for="ln">Last Name*</label><input id="ln" name="lastName" required></div>
+      <div class="field"><label for="em">Email*</label><input id="em" name="email" type="email" required></div>
+      <div class="field"><label for="co">Company</label>
+        <select id="co" name="company">
+          <option value="">Select…</option>
+          <option>Owner / Founder</option>
+          <option>Operator</option>
+          <option>Sales / BD lead</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="field"><label for="ind">Company industry</label>
+        <select id="ind" name="industry">
+          <option value="">Select Company Industry</option>
+          <option>Property restoration</option>
+          <option>Building services</option>
+          <option>Food &amp; beverage distribution</option>
+          <option>Medical / healthcare supply</option>
+          <option>Janitorial &amp; facility supply</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="field"><label for="req">Please share your requirements</label><textarea id="req" name="requirements"></textarea></div>
+      <button class="btn btn--primary submit" type="submit">Book demo</button>
+    </form>
+  </section>
+
+  <div style="height: 96px;"></div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="/features.html">Features</a>
+      <a href="/about.html">About</a>
+      <a href="/request-demo.html">Book demo</a>
+    </nav>
+    <hr class="divider">
+    <div class="footer__bottom">
+      <a href="/" class="footer__brand"><svg viewBox="0 0 56 56" fill="none"><defs><linearGradient id="footMark" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#00BBFF"/><stop offset="50%" stop-color="#7533FF"/><stop offset="100%" stop-color="#FF40F5"/></linearGradient></defs><g transform="translate(13.85, 1.2)"><path fill="url(#footMark)" d="M 5.45 25.4 L 0 25.4 L 0 14.6 L 5.45 14.6 L 5.45 7.55 L 20.2 0 L 20.2 14.6 L 28.3 14.6 L 28.3 25.4 L 4.4 25.4 M 6.5 28.2 L 28.3 28.2 L 28.3 39 L 22.85 39 L 22.85 46.05 L 8.1 53.6 L 8.1 39 L 0 39 L 0 28.2 L 8.1 28.2"/></g></svg><span>tatch</span></a>
+      <div class="footer__legal">
+        <a href="https://app.tatch.ai">Login</a>
+        <a href="/legal/privacy.html">Privacy Policy</a>
+        <a href="/legal/terms.html">Terms of Service</a>
+        <span>© 2026 Tatch Ventures Inc.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="scripts/site.js" defer></script>
+</body>
+</html>
